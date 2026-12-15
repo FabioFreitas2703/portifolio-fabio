@@ -212,10 +212,11 @@
   }
 }
 
+
 @media (max-width: 700px) {
   .hero {
     min-height: auto;
-    padding: 60px 6% 90px;
+    padding: 110px 6% 90px;
   }
 
   .hero-container {
@@ -225,6 +226,21 @@
 
   .hero-content {
     text-align: center;
+  }
+
+  .hero-greeting {
+    font-size: 16px;
+    margin-bottom: 15px;
+  }
+
+  .hero-content h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+  }
+
+  .hero-content h2 {
+    font-size: 22px;
   }
 
   .hero-description {
