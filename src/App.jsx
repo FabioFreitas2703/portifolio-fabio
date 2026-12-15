@@ -13,7 +13,7 @@ function App() {
   return (
     <ThemeProvider>
       <LanguageProvider>
-        <BrowserRouter>
+        <BrowserRouter basename="/portifolio-fabio">
           <Routes>
             <Route path="/" element={<Home />} />
 
