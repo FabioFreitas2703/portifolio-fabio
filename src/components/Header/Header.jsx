@@ -69,8 +69,9 @@ function Header() {
           <a href="#inicio" onClick={fecharMenu}>{t.home}</a>
           <a href="#sobre" onClick={fecharMenu}>{t.about}</a>
           <a href="#habilidades" onClick={fecharMenu}>{t.skills}</a>
-          <a href="#projetos" onClick={fecharMenu}>{t.projects}</a>
           <a href="#formacao" onClick={fecharMenu}>{t.education}</a>
+          <a href="#projetos" onClick={fecharMenu}>{t.projects}</a>
+          
 
           <div className="header-controls">
             <div className="language-selector">
