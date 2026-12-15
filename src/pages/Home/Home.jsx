@@ -5,6 +5,7 @@ import About from "../../components/About/About";
 import Skills from "../../components/Skills/Skills";
 import Projects from "../../components/Projects/Projects";
 import Formation from "../../components/Formation/Formation";
+import Contact from "../../components/Contact/Contact";
 
 function Home() {
   useEffect(() => {
@@ -25,6 +26,7 @@ function Home() {
       <Formation />
       <Skills />
       <Projects />
+      <Contact />
       
     </>
   );
