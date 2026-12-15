@@ -1,0 +1,299 @@
+
+.project-details {
+  min-height: 100vh;
+  padding: 120px 24px 80px;
+  background: var(--bg-primary);
+  color: var(--text-primary);
+}
+
+.project-details-container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* Botão voltar */
+
+.project-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 45px;
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.project-back:hover {
+  color: var(--accent);
+}
+
+/* Cabeçalho */
+
+.project-details-header {
+  max-width: 850px;
+  margin-bottom: 65px;
+}
+
+.project-details-header > span {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.project-details-header h1 {
+  margin-bottom: 22px;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.2;
+}
+
+.project-details-header p,
+.project-details-overview p {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+/* Seções */
+
+.project-details-overview,
+.project-details-features,
+.project-details-technologies,
+.project-details-gallery {
+  margin-bottom: 60px;
+}
+
+.project-details h2 {
+  margin-bottom: 25px;
+  font-size: 1.6rem;
+}
+
+/* Funcionalidades */
+
+.project-details-features ul {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+  list-style: none;
+}
+
+.project-details-features li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 18px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background: var(--bg-secondary);
+  color: var(--text-secondary);
+}
+
+.project-details-features li svg {
+  flex-shrink: 0;
+  color: var(--accent);
+}
+
+/* Tecnologias */
+
+.project-details-technologies .project-technologies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.project-details-technologies .project-technologies span {
+  padding: 10px 16px;
+  border: 1px solid var(--border-color);
+  border-radius: 8px;
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  font-size: 0.9rem;
+}
+
+/* Galeria */
+
+.details-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 24px;
+}
+.details-gallery-grid figure {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.details-gallery-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+
+.details-gallery-grid figcaption {
+  padding: 12px;
+  color: var(--text-secondary);
+  text-align: center;
+}
+
+
+/* GitHub */
+
+.project-github-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 22px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.project-github-link:hover {
+  background: var(--accent-hover);
+  transform: translateY(-3px);
+}
+
+/* Responsividade */
+
+@media (max-width: 768px) {
+  .details-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+}
+  .project-details-header {
+    margin-bottom: 45px;
+  }
+
+  .project-details-features ul,
+  .details-gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .project-details h2 {
+    font-size: 1.4rem;
+  }
+
+
+@media (max-width: 480px) {
+  .project-details {
+    padding: 90px 16px 50px;
+  }
+
+  .project-details-header h1 {
+    font-size: 2rem;
+  }
+
+  .project-github-link {
+    width: 100%;
+    justify-content: center;
+  }
+}
+
+/* Card compacto de projetos */
+
+.project-card {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  align-items: center;
+  gap: 25px;
+  width: 100%;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 16px;
+  background: var(--bg-secondary);
+}
+
+/* Imagem de destaque */
+
+.project-preview {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.project-preview-image {
+  display: block;
+  width: 100%;
+  height: 140px;
+  object-fit: contain;
+  background: var(--bg-card);
+}
+
+/* Conteúdo */
+
+.project-content h3 {
+  margin: 12px 0;
+  font-size: 1.15rem;
+}
+
+.project-content p {
+  color: var(--text-secondary);
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.project-content .project-technologies {
+  margin: 15px 0;
+}
+
+/* Botão */
+
+.project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* Celular */
+
+@media (max-width: 600px) {
+  .project-card {
+    grid-template-columns: 1fr;
+    max-width: 380px;
+    gap: 18px;
+  }
+
+  .project-preview-image {
+    height: 170px;
+  }
+}
+
+.back-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 28px;
+
+  color: var(--text-secondary);
+  font-size: 14px;
+  font-weight: 500;
+  text-decoration: none;
+
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.back-link:hover {
+  color: var(--accent);
+  text-decoration: none;
+  transform: translateX(-4px);
+}
+
+.back-link svg {
+  font-size: 17px;
+  transition: transform 0.3s ease;
+}
+

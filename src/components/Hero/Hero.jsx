@@ -17,7 +17,7 @@ function Hero() {
   const text = {
     pt: {
       greeting: "Olá, eu sou",
-      role: "Desenvolvedor Full Stack, colocar uma corzinha nesse modo claro hein",
+      role: "Desenvolvedor Full Stack",
       description:
         "Sou apaixonado por tecnologia e desenvolvimento web. Crio interfaces modernas e soluções que unem funcionalidade, organização e boas experiências para os usuários.",
       projects: "Ver projetos",
