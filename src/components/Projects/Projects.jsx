@@ -1,3 +1,4 @@
+
 import { Link } from "react-router-dom";
 import { useLanguage } from "../../context/LanguageContext";
 
@@ -14,20 +15,15 @@ function Projects() {
       title: "Projetos",
       description:
         "Conheça alguns projetos que desenvolvi aplicando meus conhecimentos em desenvolvimento web.",
-      category: "Sistema de gerenciamento de projetos",
-      projectDescription:
-        "Sistema desenvolvido para administrar projetos, tarefas e usuários, com autenticação e controle de acesso.",
+      projectName: "Sistema de Gestão de Projetos (SGP)",
       viewMore: "Ver mais",
-      
     },
     en: {
       subtitle: "MY WORK",
       title: "Projects",
       description:
         "Explore some projects I developed applying my web development skills.",
-      category: "Project management system",
-      projectDescription:
-        "A system developed to manage projects, tasks and users, with authentication and access control.",
+      projectName: "Project Management System (SGP)",
       viewMore: "View more",
     },
   };
@@ -44,9 +40,14 @@ function Projects() {
         </div>
 
         <Link to="/projetos/sgp" className="project-preview-card">
-          <img src={dashboard} alt="Dashboard do sistema SGP" />
+          <div className="project-preview-image">
+            <img src={dashboard} alt="Dashboard do sistema SGP" />
+            <span className="project-preview-label">{t.viewMore}</span>
+          </div>
 
-          <span className="project-preview-label">{t.viewMore}</span>
+          <div className="project-preview-info">
+            <h3>{t.projectName}</h3>
+          </div>
         </Link>
       </div>
     </section>
