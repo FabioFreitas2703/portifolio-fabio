@@ -79,7 +79,7 @@ function Hero() {
             </a>
 
             <a
-              href="https://www.linkedin.com/in/analistafabiosilva/"
+              href="https://www.linkedin.com/in/fabiosfreitas/"
               target="_blank"
               rel="noreferrer"
               aria-label="LinkedIn"
